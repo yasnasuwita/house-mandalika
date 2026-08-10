@@ -6,7 +6,6 @@ import { occursOn } from "@/lib/agenda";
 import { AGENDA_TYPE_BADGE } from "@/lib/categories";
 import IconGrid from "@/components/IconGrid";
 import StatCard from "@/components/StatCard";
-import { logoutAction } from "@/app/actions";
 
 export const dynamic = "force-dynamic";
 
@@ -44,16 +43,8 @@ export default async function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      <header className="flex items-center justify-between">
-        <div>
-          <p className="text-xs text-zinc-500">Selamat datang di</p>
-          <h1 className="text-xl font-bold">🏡 Casa de Mandalika</h1>
-        </div>
-        <form action={logoutAction}>
-          <button className="text-xs font-medium text-zinc-400 underline underline-offset-2">
-            Keluar
-          </button>
-        </form>
+      <header>
+        <p className="text-sm text-zinc-500">Selamat datang kembali 👋</p>
       </header>
 
       <IconGrid />
